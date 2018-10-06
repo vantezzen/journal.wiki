@@ -1,0 +1,3 @@
+Journals dashboard is **_in no way_** meant to be used on a public server. There is no login screen, your settings (including server credentials when using automatic uploading) are stored in plain text in a publicly availible folder. Please **_only_** use Journal on a local or otherwise protected webserver.
+
+Please note that these warning do not apply to the final static files stored in the `public/` folder.
