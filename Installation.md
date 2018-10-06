@@ -1,0 +1,3 @@
+1. Download the [newest release](https://github.com/vantezzen/journal/releases) in the `Full` or `Source Code` version. The `Full` version comes pre-packaged with all composer dependecies - ready to install on your webserver - while the `Source Code` version needs to be installed through `composer install` first. You can also download the current developer version from [https://github.com/vantezzen/journal/archive/master.zip](https://github.com/vantezzen/journal/archive/master.zip). This version may be still unstable.
+2. Unpack the downloaded file and make sure PHP can read and write to `public/` and `tables/` 
+3. Open Journal in your browser and start writing!
